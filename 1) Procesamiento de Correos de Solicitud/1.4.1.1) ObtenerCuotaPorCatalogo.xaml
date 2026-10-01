@@ -85,7 +85,7 @@
       <AssemblyReference>WindowsBase</AssemblyReference>
     </scg:List>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="1.4.1.1) ExtraerCuotasHidros" DisplayName="1.4.1.1) ExtraerCuotasHidros" sap:VirtualizedContainerService.HintSize="1490.8000000000002,6664" sap2010:WorkflowViewState.IdRef="Sequence_366">
+  <Sequence sap2010:Annotation.AnnotationText="1.4.1.1) ExtraerCuotasHidros" DisplayName="1.4.1.1) ExtraerCuotasHidros" sap:VirtualizedContainerService.HintSize="1410,3741" sap2010:WorkflowViewState.IdRef="Sequence_366">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="SeccionCuotas_str" />
       <Variable x:TypeArguments="x:String" Name="CoberturaCuotas_str" />
@@ -101,7 +101,7 @@
         <x:Boolean x:Key="IsPinned">False</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Assign DisplayName="BodyOfWater_str" sap:VirtualizedContainerService.HintSize="556.8,174.4" sap2010:WorkflowViewState.IdRef="Assign_857">
+    <Assign DisplayName="BodyOfWater_str" sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="Assign_857">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[BodyOfWater_str]</OutArgument>
       </Assign.To>
@@ -109,7 +109,7 @@
         <InArgument x:TypeArguments="x:String">[i_BodyOfWater_str]</InArgument>
       </Assign.Value>
     </Assign>
-    <Assign DisplayName="SeccionCuotas_str" sap:VirtualizedContainerService.HintSize="556.8,174.4" sap2010:WorkflowViewState.IdRef="Assign_855">
+    <Assign DisplayName="SeccionCuotas_str" sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="Assign_855">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[SeccionCuotas_str]</OutArgument>
       </Assign.To>
@@ -117,7 +117,7 @@
         <InArgument x:TypeArguments="x:String">[io_CurrentRowData("SECCION_CAT").ToString]</InArgument>
       </Assign.Value>
     </Assign>
-    <Assign DisplayName="CoberturaCuotas_str" sap:VirtualizedContainerService.HintSize="556.8,174.4" sap2010:WorkflowViewState.IdRef="Assign_856">
+    <Assign DisplayName="CoberturaCuotas_str" sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="Assign_856">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[CoberturaCuotas_str]</OutArgument>
       </Assign.To>
@@ -125,7 +125,7 @@
         <InArgument x:TypeArguments="x:String">[io_CurrentRowData("COBERTURA_CAT").ToString]</InArgument>
       </Assign.Value>
     </Assign>
-    <Assign DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="556.8,174.4" sap2010:WorkflowViewState.IdRef="Assign_845">
+    <Assign DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="Assign_845">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[ColumnaCoutas_str]</OutArgument>
       </Assign.To>
@@ -135,7 +135,7 @@
         </InArgument>
       </Assign.Value>
     </Assign>
-    <Switch x:TypeArguments="x:String" sap2010:Annotation.AnnotationText="i_ZonaCatastroficaGbl_str.ToUpper.Trim" DisplayName="PARA SELECCIONAR LA COLUMNA" Expression="[i_ZonaCatastroficaGbl_str.ToUpper.Trim]" sap:VirtualizedContainerService.HintSize="556.8,1243.2" sap2010:WorkflowViewState.IdRef="Switch`1_5">
+    <Switch x:TypeArguments="x:String" sap2010:Annotation.AnnotationText="i_ZonaCatastroficaGbl_str.ToUpper.Trim" DisplayName="PARA SELECCIONAR LA COLUMNA" Expression="[i_ZonaCatastroficaGbl_str.ToUpper.Trim]" sap:VirtualizedContainerService.HintSize="522,585" sap2010:WorkflowViewState.IdRef="Switch`1_5">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsPinned">False</x:Boolean>
@@ -143,7 +143,7 @@
           <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <Assign x:Key="BB" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="449.6,142.4" sap2010:WorkflowViewState.IdRef="Assign_846">
+      <Assign x:Key="BB" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Assign_846">
         <Assign.To>
           <OutArgument x:TypeArguments="x:String">[ColumnaCoutas_str]</OutArgument>
         </Assign.To>
@@ -151,7 +151,7 @@
           <InArgument x:TypeArguments="x:String">BB (BAHIA DE BANDERAS)</InArgument>
         </Assign.Value>
       </Assign>
-      <Assign x:Key="PSUR" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="449.6,142.4" sap2010:WorkflowViewState.IdRef="Assign_847">
+      <Assign x:Key="PSUR" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Assign_847">
         <Assign.To>
           <OutArgument x:TypeArguments="x:String">[ColumnaCoutas_str]</OutArgument>
         </Assign.To>
@@ -159,7 +159,7 @@
           <InArgument x:TypeArguments="x:String">PSUR (PACIFICO SUR)</InArgument>
         </Assign.Value>
       </Assign>
-      <Assign x:Key="BSUR" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="449.6,142.4" sap2010:WorkflowViewState.IdRef="Assign_848">
+      <Assign x:Key="BSUR" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Assign_848">
         <Assign.To>
           <OutArgument x:TypeArguments="x:String">[ColumnaCoutas_str]</OutArgument>
         </Assign.To>
@@ -167,7 +167,7 @@
           <InArgument x:TypeArguments="x:String">BSUR (BAJA SUR)</InArgument>
         </Assign.Value>
       </Assign>
-      <Assign x:Key="PYG" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="449.6,142.4" sap2010:WorkflowViewState.IdRef="Assign_849">
+      <Assign x:Key="PYG" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Assign_849">
         <Assign.To>
           <OutArgument x:TypeArguments="x:String">[ColumnaCoutas_str]</OutArgument>
         </Assign.To>
@@ -175,7 +175,7 @@
           <InArgument x:TypeArguments="x:String">PYG (PENINSULA DE YUCATAN Y GOLFO DE MEXICO)</InArgument>
         </Assign.Value>
       </Assign>
-      <Assign x:Key="RMEX" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="449.6,142.4" sap2010:WorkflowViewState.IdRef="Assign_850">
+      <Assign x:Key="RMEX" DisplayName="ColumnaCoutas_str" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Assign_850">
         <Assign.To>
           <OutArgument x:TypeArguments="x:String">[ColumnaCoutas_str]</OutArgument>
         </Assign.To>
@@ -184,7 +184,7 @@
         </Assign.Value>
       </Assign>
     </Switch>
-    <TryCatch DisplayName="Intentar capturar" sap:VirtualizedContainerService.HintSize="556.8,4668.8" sap2010:WorkflowViewState.IdRef="TryCatch_3">
+    <TryCatch DisplayName="Intentar capturar" sap:VirtualizedContainerService.HintSize="522,2402" sap2010:WorkflowViewState.IdRef="TryCatch_3">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsPinned">False</x:Boolean>
@@ -192,14 +192,14 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <TryCatch.Try>
-        <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="555.2,3698.4" sap2010:WorkflowViewState.IdRef="Sequence_368">
+        <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="520,1435" sap2010:WorkflowViewState.IdRef="Sequence_368">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               <x:Boolean x:Key="IsPinned">False</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Sequence sap2010:Annotation.AnnotationText="Seleccionando Tabla de Cuotas para la consulta" DisplayName="Seleccionando Tabla de Cuotas" sap:VirtualizedContainerService.HintSize="521.6,844" sap2010:WorkflowViewState.IdRef="Sequence_376">
+          <Sequence sap2010:Annotation.AnnotationText="Seleccionando Tabla de Cuotas para la consulta" DisplayName="Seleccionando Tabla de Cuotas" sap:VirtualizedContainerService.HintSize="486,643" sap2010:WorkflowViewState.IdRef="Sequence_376">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -207,7 +207,7 @@
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <If Condition="[BodyOfWater_str.Equals(&quot;Yes&quot;)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="451.2,720.8" sap2010:WorkflowViewState.IdRef="If_79">
+            <If Condition="[BodyOfWater_str.Equals(&quot;Yes&quot;)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="452,520" sap2010:WorkflowViewState.IdRef="If_79">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -215,14 +215,15 @@
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
               <If.Then>
-                <Sequence sap2010:Annotation.AnnotationText="i_CuotasWaterYes_tbl" DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,334.4" sap2010:WorkflowViewState.IdRef="Sequence_377">
+                <Sequence sap2010:Annotation.AnnotationText="i_CuotasWaterYes_tbl" DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,56" sap2010:WorkflowViewState.IdRef="Sequence_377">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                       <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <Assign sap2010:Annotation.AnnotationText="i_CuotasWaterYes_tbl.Select(&quot;Sección = '&quot;+SeccionCuotas_str+&quot;' and Cobertura='&quot;+CoberturaCuotas_str+&quot;'&quot;).CopyToDataTable" DisplayName="CuotaEncontrada_tbl" sap:VirtualizedContainerService.HintSize="416,243.2" sap2010:WorkflowViewState.IdRef="Assign_810">
+                  <Assign sap2010:Annotation.AnnotationText="i_CuotasWaterYes_tbl.Select(&quot;Sección = '&quot;+SeccionCuotas_str+&quot;' and Cobertura='&quot;+CoberturaCuotas_str+&quot;'&quot;).CopyToDataTable" DisplayName="CuotaEncontrada_tbl" sap:VirtualizedContainerService.HintSize="416,243" sap2010:WorkflowViewState.IdRef="Assign_810">
                     <Assign.To>
                       <OutArgument x:TypeArguments="sd:DataTable">[CuotaEncontrada_tbl]</OutArgument>
                     </Assign.To>
@@ -238,26 +239,31 @@
                 </Sequence>
               </If.Then>
               <If.Else>
-                <Sequence sap2010:Annotation.AnnotationText="i_CuotasWaterNo_tbl" DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,256.8" sap2010:WorkflowViewState.IdRef="Sequence_378">
+                <Sequence sap2010:Annotation.AnnotationText="i_CuotasWaterNo_tbl" DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,334" sap2010:WorkflowViewState.IdRef="Sequence_378">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <Assign DisplayName="CuotaEncontrada_tbl" sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="Assign_858">
+                  <Assign sap2010:Annotation.AnnotationText="i_CuotasWaterNo_tbl.Select(&quot;Sección = '&quot;+SeccionCuotas_str+&quot;' and Cobertura='&quot;+CoberturaCuotas_str+&quot;'&quot;).CopyToDataTable" DisplayName="CuotaEncontrada_tbl" sap:VirtualizedContainerService.HintSize="416,243" sap2010:WorkflowViewState.IdRef="Assign_858">
                     <Assign.To>
                       <OutArgument x:TypeArguments="sd:DataTable">[CuotaEncontrada_tbl]</OutArgument>
                     </Assign.To>
                     <Assign.Value>
                       <InArgument x:TypeArguments="sd:DataTable">[i_CuotasWaterNo_tbl.Select("Sección = '"+SeccionCuotas_str+"' and Cobertura='"+CoberturaCuotas_str+"'").CopyToDataTable]</InArgument>
                     </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
                   </Assign>
                 </Sequence>
               </If.Else>
             </If>
           </Sequence>
-          <If sap2010:Annotation.AnnotationText="Si hay resultados en la consulta" Condition="[CuotaEncontrada_tbl.Rows.Count&gt;0]" DisplayName="Si hay resultados en la consulta" sap:VirtualizedContainerService.HintSize="521.6,2545.6" sap2010:WorkflowViewState.IdRef="If_80">
+          <If sap2010:Annotation.AnnotationText="Si hay resultados en la consulta" Condition="[CuotaEncontrada_tbl.Rows.Count&gt;0]" DisplayName="Si hay resultados en la consulta" sap:VirtualizedContainerService.HintSize="486,483" sap2010:WorkflowViewState.IdRef="If_80">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
@@ -266,14 +272,15 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
             <If.Then>
-              <Sequence sap2010:Annotation.AnnotationText="Hay Cuota" DisplayName="Then" sap:VirtualizedContainerService.HintSize="520,2119.2" sap2010:WorkflowViewState.IdRef="Sequence_379">
+              <Sequence sap2010:Annotation.AnnotationText="Hay Cuota" DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,56" sap2010:WorkflowViewState.IdRef="Sequence_379">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                     <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <Assign sap2010:Annotation.AnnotationText="CuotaEncontrada_tbl(0)(ColumnaCoutas_str).toString" DisplayName="LineaDeTexto_str" sap:VirtualizedContainerService.HintSize="486.4,219.2" sap2010:WorkflowViewState.IdRef="Assign_811">
+                <Assign sap2010:Annotation.AnnotationText="CuotaEncontrada_tbl(0)(ColumnaCoutas_str).toString" DisplayName="LineaDeTexto_str" sap:VirtualizedContainerService.HintSize="416,220" sap2010:WorkflowViewState.IdRef="Assign_811">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:String">[io_LineaDeTexto_str]</OutArgument>
                   </Assign.To>
@@ -286,7 +293,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </Assign>
-                <Assign DisplayName="NumberCadena_str" sap:VirtualizedContainerService.HintSize="486.4,174.4" sap2010:WorkflowViewState.IdRef="Assign_817">
+                <Assign DisplayName="NumberCadena_str" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_817">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:String">[NumberCadena_str]</OutArgument>
                   </Assign.To>
@@ -294,15 +301,15 @@
                     <InArgument x:TypeArguments="x:String">[io_LineaDeTexto_str]</InArgument>
                   </Assign.Value>
                 </Assign>
-                <If Condition="[NumberCadena_str.Contains(&quot;.&quot;)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="486.4,1468.8" sap2010:WorkflowViewState.IdRef="If_78">
+                <If Condition="[NumberCadena_str.Contains(&quot;.&quot;)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="If_78">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                   <If.Then>
-                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="484.8,1104.8" sap2010:WorkflowViewState.IdRef="Sequence_373">
+                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,1108" sap2010:WorkflowViewState.IdRef="Sequence_373">
                       <Sequence.Variables>
                         <Variable x:TypeArguments="x:Int32" Name="PosDelPunto_int" />
                         <Variable x:TypeArguments="x:Int32" Name="CantDeCeros_int" />
@@ -314,7 +321,7 @@
                           <x:Boolean x:Key="IsPinned">False</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <Assign DisplayName="PosDelPunto_int" sap:VirtualizedContainerService.HintSize="451.2,174.4" sap2010:WorkflowViewState.IdRef="Assign_818">
+                      <Assign DisplayName="PosDelPunto_int" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_818">
                         <Assign.To>
                           <OutArgument x:TypeArguments="x:Int32">[PosDelPunto_int]</OutArgument>
                         </Assign.To>
@@ -322,7 +329,7 @@
                           <InArgument x:TypeArguments="x:Int32">[NumberCadena_str.IndexOf(".")]</InArgument>
                         </Assign.Value>
                       </Assign>
-                      <Assign DisplayName="CantDeCeros_int" sap:VirtualizedContainerService.HintSize="451.2,174.4" sap2010:WorkflowViewState.IdRef="Assign_819">
+                      <Assign DisplayName="CantDeCeros_int" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_819">
                         <Assign.To>
                           <OutArgument x:TypeArguments="x:Int32">[CantDeCeros_int]</OutArgument>
                         </Assign.To>
@@ -330,7 +337,7 @@
                           <InArgument x:TypeArguments="x:Int32">[7-(NumberCadena_str.Length - PosDelPunto_int)]</InArgument>
                         </Assign.Value>
                       </Assign>
-                      <Assign DisplayName="CuentaCeros_int" sap:VirtualizedContainerService.HintSize="451.2,174.4" sap2010:WorkflowViewState.IdRef="Assign_820">
+                      <Assign DisplayName="CuentaCeros_int" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_820">
                         <Assign.To>
                           <OutArgument x:TypeArguments="x:Int32">[CuentaCeros_int]</OutArgument>
                         </Assign.To>
@@ -338,16 +345,16 @@
                           <InArgument x:TypeArguments="x:Int32">0</InArgument>
                         </Assign.Value>
                       </Assign>
-                      <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[CuentaCeros_int&lt;CantDeCeros_int]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="451.2,521.6" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_7">
+                      <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[CuentaCeros_int&lt;CantDeCeros_int]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="452,523" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_7">
                         <ui:InterruptibleWhile.Body>
-                          <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="449.6,400" sap2010:WorkflowViewState.IdRef="Sequence_372">
+                          <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="450,401" sap2010:WorkflowViewState.IdRef="Sequence_372">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
-                            <Assign DisplayName="NumberCadena_str" sap:VirtualizedContainerService.HintSize="416,174.4" sap2010:WorkflowViewState.IdRef="Assign_821">
+                            <Assign DisplayName="NumberCadena_str" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_821">
                               <Assign.To>
                                 <OutArgument x:TypeArguments="x:String">[NumberCadena_str]</OutArgument>
                               </Assign.To>
@@ -355,7 +362,7 @@
                                 <InArgument x:TypeArguments="x:String">[NumberCadena_str+"0"]</InArgument>
                               </Assign.Value>
                             </Assign>
-                            <Assign DisplayName="CuentaCeros_int" sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="Assign_822">
+                            <Assign DisplayName="CuentaCeros_int" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_822">
                               <Assign.To>
                                 <OutArgument x:TypeArguments="x:Int32">[CuentaCeros_int]</OutArgument>
                               </Assign.To>
@@ -375,14 +382,14 @@
                     </Sequence>
                   </If.Then>
                   <If.Else>
-                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="484.8,225.6" sap2010:WorkflowViewState.IdRef="Sequence_374">
+                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486,226" sap2010:WorkflowViewState.IdRef="Sequence_374">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           <x:Boolean x:Key="IsPinned">False</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <Assign DisplayName="NumberCadena_str" sap:VirtualizedContainerService.HintSize="451.2,165.6" sap2010:WorkflowViewState.IdRef="Assign_823">
+                      <Assign DisplayName="NumberCadena_str" sap:VirtualizedContainerService.HintSize="452,166" sap2010:WorkflowViewState.IdRef="Assign_823">
                         <Assign.To>
                           <OutArgument x:TypeArguments="x:String">[NumberCadena_str]</OutArgument>
                         </Assign.To>
@@ -393,7 +400,7 @@
                     </Sequence>
                   </If.Else>
                 </If>
-                <Assign DisplayName="LineaDeTexto_str" sap:VirtualizedContainerService.HintSize="486.4,165.6" sap2010:WorkflowViewState.IdRef="Assign_824">
+                <Assign DisplayName="LineaDeTexto_str" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_824">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:String">[io_LineaDeTexto_str]</OutArgument>
                   </Assign.To>
@@ -404,14 +411,14 @@
               </Sequence>
             </If.Then>
             <If.Else>
-              <Sequence sap2010:Annotation.AnnotationText="No hay Cuota" DisplayName="Else" sap:VirtualizedContainerService.HintSize="520,256.8" sap2010:WorkflowViewState.IdRef="Sequence_380">
+              <Sequence sap2010:Annotation.AnnotationText="No hay Cuota" DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,257" sap2010:WorkflowViewState.IdRef="Sequence_380">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <Assign DisplayName="LineaDeTexto_str" sap:VirtualizedContainerService.HintSize="486.4,165.6" sap2010:WorkflowViewState.IdRef="Assign_859">
+                <Assign DisplayName="LineaDeTexto_str" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_859">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:String">[io_LineaDeTexto_str]</OutArgument>
                   </Assign.To>
@@ -422,14 +429,14 @@
               </Sequence>
             </If.Else>
           </If>
-          <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="521.6,248.8" sap2010:WorkflowViewState.IdRef="Sequence_375">
+          <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="486,249" sap2010:WorkflowViewState.IdRef="Sequence_375">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <Assign DisplayName="io_CurrentRowData(&quot;CUOTA&quot;)" sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="Assign_854">
+            <Assign DisplayName="io_CurrentRowData(&quot;CUOTA&quot;)" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_854">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:Object">[io_CurrentRowData("CUOTA")]</OutArgument>
               </Assign.To>
@@ -452,14 +459,14 @@
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="si:IOException" Name="exception" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="555.2,748.8" sap2010:WorkflowViewState.IdRef="Sequence_369">
+            <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="520,751" sap2010:WorkflowViewState.IdRef="Sequence_369">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <Assign DisplayName="HAY_ERROR" sap:VirtualizedContainerService.HintSize="521.6,174.4" sap2010:WorkflowViewState.IdRef="Assign_812">
+              <Assign DisplayName="HAY_ERROR" sap:VirtualizedContainerService.HintSize="486,175" sap2010:WorkflowViewState.IdRef="Assign_812">
                 <Assign.To>
                   <OutArgument x:TypeArguments="x:Object">[io_CurrentRowData("HAY_ERROR")]</OutArgument>
                 </Assign.To>
@@ -467,7 +474,7 @@
                   <InArgument x:TypeArguments="x:Object">["ERROR"]</InArgument>
                 </Assign.Value>
               </Assign>
-              <Assign DisplayName="ERROR" sap:VirtualizedContainerService.HintSize="521.6,174.4" sap2010:WorkflowViewState.IdRef="Assign_813">
+              <Assign DisplayName="ERROR" sap:VirtualizedContainerService.HintSize="486,175" sap2010:WorkflowViewState.IdRef="Assign_813">
                 <Assign.To>
                   <OutArgument x:TypeArguments="x:Object">[io_CurrentRowData("ERROR")]</OutArgument>
                 </Assign.To>
@@ -475,7 +482,7 @@
                   <InArgument x:TypeArguments="x:Object">["La Zona Catastrófica no se encuentra en el Catálogo de Cuotas. "]</InArgument>
                 </Assign.Value>
               </Assign>
-              <Assign DisplayName="io_MessageSeq_str" sap:VirtualizedContainerService.HintSize="521.6,174.4" sap2010:WorkflowViewState.IdRef="Assign_814">
+              <Assign DisplayName="io_MessageSeq_str" sap:VirtualizedContainerService.HintSize="486,175" sap2010:WorkflowViewState.IdRef="Assign_814">
                 <Assign.To>
                   <OutArgument x:TypeArguments="x:String">[io_MessageSeq_str]</OutArgument>
                 </Assign.To>
@@ -483,7 +490,7 @@
                   <InArgument x:TypeArguments="x:String">[io_MessageSeq_str+io_CurrentRowData("ERROR").ToString]</InArgument>
                 </Assign.Value>
               </Assign>
-              <Assign DisplayName="LineaDeTexto_str" sap:VirtualizedContainerService.HintSize="521.6,165.6" sap2010:WorkflowViewState.IdRef="Assign_815">
+              <Assign DisplayName="LineaDeTexto_str" sap:VirtualizedContainerService.HintSize="486,166" sap2010:WorkflowViewState.IdRef="Assign_815">
                 <Assign.To>
                   <OutArgument x:TypeArguments="x:String">[io_LineaDeTexto_str]</OutArgument>
                 </Assign.To>

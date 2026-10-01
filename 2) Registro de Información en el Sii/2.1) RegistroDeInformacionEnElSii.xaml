@@ -84,6 +84,7 @@
       <x:String>UiPath.UIAutomationNext.Models</x:String>
       <x:String>UiPath.Platform.SyncObjects</x:String>
       <x:String>System.Numerics</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
     </scg:List>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -169,6 +170,7 @@
       <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
       <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
     </scg:List>
   </TextExpression.ReferencesForImplementation>
   <sap:WorkflowViewStateService.ViewState>
@@ -177,7 +179,7 @@
       <x:Boolean x:Key="ShouldCollapseAll">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence sap2010:Annotation.AnnotationText="Esta secuencia contiene las actividades principales para registrar información de la HC en el sistema Sii." DisplayName="2.1) RegistroDeInformacionEnElSii.xaml" sap:VirtualizedContainerService.HintSize="1187,11944" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap2010:Annotation.AnnotationText="Esta secuencia contiene las actividades principales para registrar información de la HC en el sistema Sii." DisplayName="2.1) RegistroDeInformacionEnElSii.xaml" sap:VirtualizedContainerService.HintSize="1460,2090" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="scg:Dictionary(x:String, x:Object)" Name="Configuracion" />
       <Variable x:TypeArguments="sd:DataTable" Name="ConsolidadoNCWM_dt" />
@@ -217,7 +219,7 @@
         <x:Boolean x:Key="IsPinned">False</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <TryCatch sap2010:Annotation.AnnotationText="Try Catch 2.1) RegistroDeInformacionEnElSii.xaml" DisplayName="Try Catch 2.1) RegistroDeInformacionEnElSii.xaml" sap:VirtualizedContainerService.HintSize="946,11890" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+    <TryCatch sap2010:Annotation.AnnotationText="Try Catch 2.1) RegistroDeInformacionEnElSii.xaml" DisplayName="Try Catch 2.1) RegistroDeInformacionEnElSii.xaml" sap:VirtualizedContainerService.HintSize="912,2036" sap2010:WorkflowViewState.IdRef="TryCatch_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -226,7 +228,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <TryCatch.Try>
-        <Sequence DisplayName="Try Sequence  2.1) RegistroDeInformacionEnElSii.xaml" sap:VirtualizedContainerService.HintSize="944,11555" sap2010:WorkflowViewState.IdRef="Sequence_12">
+        <Sequence DisplayName="Try Sequence  2.1) RegistroDeInformacionEnElSii.xaml" sap:VirtualizedContainerService.HintSize="910,1701" sap2010:WorkflowViewState.IdRef="Sequence_12">
           <Sequence.Variables>
             <Variable x:TypeArguments="x:Boolean" Name="HayErrorAlCapturarCobertura_bln" />
             <Variable x:TypeArguments="x:Int32" Default="0" Name="ReintentosLoales_int" />
@@ -237,7 +239,7 @@
               <x:Boolean x:Key="IsPinned">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Assign DisplayName="Secuencia_str Nombre de la Secuencia a ejecutar" sap:VirtualizedContainerService.HintSize="910,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+          <Assign DisplayName="Secuencia_str Nombre de la Secuencia a ejecutar" sap:VirtualizedContainerService.HintSize="876,175" sap2010:WorkflowViewState.IdRef="Assign_3">
             <Assign.To>
               <OutArgument x:TypeArguments="x:String">[Secuencia_str]</OutArgument>
             </Assign.To>
@@ -251,7 +253,7 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </Assign>
-          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke ManejoDeMensajesErrores" sap:VirtualizedContainerService.HintSize="910,57" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="90) CommonFlows\ManejoDeMensajesErrores.xaml">
+          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke ManejoDeMensajesErrores" sap:VirtualizedContainerService.HintSize="876,57" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="90) CommonFlows\ManejoDeMensajesErrores.xaml">
             <ui:InvokeWorkflowFile.Arguments>
               <InArgument x:TypeArguments="x:String" x:Key="i_Mensaje_str">["___INI: "+Secuencia_str]</InArgument>
               <InArgument x:TypeArguments="x:String" x:Key="i_TipoMensaje">i</InArgument>
@@ -264,7 +266,7 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:InvokeWorkflowFile>
-          <Assign DisplayName="ReintentosLoales_int" sap:VirtualizedContainerService.HintSize="910,57" sap2010:WorkflowViewState.IdRef="Assign_905">
+          <Assign DisplayName="ReintentosLoales_int" sap:VirtualizedContainerService.HintSize="876,57" sap2010:WorkflowViewState.IdRef="Assign_905">
             <Assign.To>
               <OutArgument x:TypeArguments="x:Int32">[ReintentosLoales_int]</OutArgument>
             </Assign.To>
@@ -278,16 +280,16 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </Assign>
-          <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="Se ejecta 3 veces el ciclo para intentar nuevamente el registro de las solciitudes que pudieron tener algún error con el sistema." Condition="[ReintentosLoales_int&lt;=Convert.ToInt32(out_Config(&quot;Intentos&quot;).ToString)]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="910,10806" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_14">
+          <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="Se ejecta 3 veces el ciclo para intentar nuevamente el registro de las solciitudes que pudieron tener algún error con el sistema." Condition="[ReintentosLoales_int&lt;=Convert.ToInt32(out_Config(&quot;Intentos&quot;).ToString)]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="876,952" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_14">
             <ui:InterruptibleWhile.Body>
-              <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="908,10644" sap2010:WorkflowViewState.IdRef="Sequence_1050">
+              <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="484,776" sap2010:WorkflowViewState.IdRef="Sequence_1050">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     <x:Boolean x:Key="IsPinned">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <Sequence sap2010:Annotation.AnnotationText="2.1.0) Leer Archivo io_ArchivoSolicitudesDelDia_str" DisplayName="2.1.0) Leer Archivo io_ArchivoSolicitudesDelDia_str" sap:VirtualizedContainerService.HintSize="874,88" sap2010:WorkflowViewState.IdRef="Sequence_664">
+                <Sequence sap2010:Annotation.AnnotationText="2.1.0) Leer Archivo io_ArchivoSolicitudesDelDia_str" DisplayName="2.1.0) Leer Archivo io_ArchivoSolicitudesDelDia_str" sap:VirtualizedContainerService.HintSize="450,88" sap2010:WorkflowViewState.IdRef="Sequence_664">
                   <Sequence.Variables>
                     <Variable x:TypeArguments="sd:DataTable" Name="DatosParaHC_tbl" />
                     <Variable x:TypeArguments="sd:DataTable" Name="EspecifParaHC_tbl" />
@@ -341,7 +343,7 @@
                     </sap:WorkflowViewStateService.ViewState>
                   </ui:ReadRange>
                 </Sequence>
-                <Assign DisplayName="HayErrorAlCapturarCobertura_bln" sap:VirtualizedContainerService.HintSize="874,175" sap2010:WorkflowViewState.IdRef="Assign_875">
+                <Assign DisplayName="HayErrorAlCapturarCobertura_bln" sap:VirtualizedContainerService.HintSize="450,175" sap2010:WorkflowViewState.IdRef="Assign_875">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:Boolean">[HayErrorAlCapturarCobertura_bln]</OutArgument>
                   </Assign.To>
@@ -355,7 +357,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </Assign>
-                <Sequence sap2010:Annotation.AnnotationText="2.2.2) Procesar cada Row de ArchivoSolicitudesDelDia_dt" DisplayName="2.2.2) Procesar cada Row de ArchivoSolicitudesDelDia_dt" sap:VirtualizedContainerService.HintSize="874,10273" sap2010:WorkflowViewState.IdRef="Sequence_665">
+                <Sequence sap2010:Annotation.AnnotationText="2.2.2) Procesar cada Row de ArchivoSolicitudesDelDia_dt" DisplayName="2.2.2) Procesar cada Row de ArchivoSolicitudesDelDia_dt" sap:VirtualizedContainerService.HintSize="450,405" sap2010:WorkflowViewState.IdRef="Sequence_665">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -363,13 +365,13 @@
                       <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[ArchivoSolicitudesDelDia_dt]" DisplayName="Para cada fila de la tabla de datos" sap:VirtualizedContainerService.HintSize="840,10150" sap2010:WorkflowViewState.IdRef="ForEachRow_15">
+                  <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[ArchivoSolicitudesDelDia_dt]" DisplayName="Para cada fila de la tabla de datos" sap:VirtualizedContainerService.HintSize="416,282" sap2010:WorkflowViewState.IdRef="ForEachRow_15">
                     <ui:ForEachRow.Body>
                       <ActivityAction x:TypeArguments="sd:DataRow">
                         <ActivityAction.Argument>
                           <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRowSolicitud" />
                         </ActivityAction.Argument>
-                        <TryCatch DisplayName="Intentar capturar" sap:VirtualizedContainerService.HintSize="838,9925" sap2010:WorkflowViewState.IdRef="TryCatch_63">
+                        <TryCatch DisplayName="Intentar capturar" sap:VirtualizedContainerService.HintSize="838,3058" sap2010:WorkflowViewState.IdRef="TryCatch_63">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -377,7 +379,7 @@
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
                           <TryCatch.Try>
-                            <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="836,9343" sap2010:WorkflowViewState.IdRef="Sequence_661">
+                            <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="836,2476" sap2010:WorkflowViewState.IdRef="Sequence_661">
                               <Sequence.Variables>
                                 <Variable x:TypeArguments="ui:Window" Name="LoginPantalla_vtna" />
                               </Sequence.Variables>
@@ -387,7 +389,7 @@
                                   <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <If sap2010:Annotation.AnnotationText="String.IsNullOrEmpty(CurrentRowSolicitud(&quot;POLIZA_NUEVA&quot;).ToString.Trim) AND String.IsNullOrEmpty(CurrentRowSolicitud(&quot;ESTATUS&quot;).ToString.Trim) AND String.IsNullOrEmpty(CurrentRowSolicitud(&quot;ERROR&quot;).ToString.Trim)" Condition="[String.IsNullOrEmpty(CurrentRowSolicitud(&quot;POLIZA_NUEVA&quot;).ToString.Trim) AND String.IsNullOrEmpty(CurrentRowSolicitud(&quot;ESTATUS&quot;).ToString.Trim) AND String.IsNullOrEmpty(CurrentRowSolicitud(&quot;ERROR&quot;).ToString.Trim)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="802,9235" sap2010:WorkflowViewState.IdRef="If_213">
+                              <If sap2010:Annotation.AnnotationText="String.IsNullOrEmpty(CurrentRowSolicitud(&quot;POLIZA_NUEVA&quot;).ToString.Trim) AND String.IsNullOrEmpty(CurrentRowSolicitud(&quot;ESTATUS&quot;).ToString.Trim) AND String.IsNullOrEmpty(CurrentRowSolicitud(&quot;ERROR&quot;).ToString.Trim)" Condition="[String.IsNullOrEmpty(CurrentRowSolicitud(&quot;POLIZA_NUEVA&quot;).ToString.Trim) AND String.IsNullOrEmpty(CurrentRowSolicitud(&quot;ESTATUS&quot;).ToString.Trim) AND String.IsNullOrEmpty(CurrentRowSolicitud(&quot;ERROR&quot;).ToString.Trim)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="802,2368" sap2010:WorkflowViewState.IdRef="If_213">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                     <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -396,7 +398,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                                 <If.Then>
-                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="800,8961" sap2010:WorkflowViewState.IdRef="Sequence_1368">
+                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="800,2094" sap2010:WorkflowViewState.IdRef="Sequence_1368">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1062,13 +1064,13 @@
                                         </TryCatch.Finally>
                                       </TryCatch>
                                     </Sequence>
-                                    <uix:NApplicationCard sap2010:Annotation.AnnotationText="2.1.2) Ir a Emisio" AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Utilizar Aplicación: Emisión Generales  -  Database: *  -  User: RPAGDL" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="766,8515" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" ScopeGuid="bbe45847-5d49-4788-a03c-ddef3318a2e1" Version="V2">
+                                    <uix:NApplicationCard sap2010:Annotation.AnnotationText="2.1.2) Ir a Emisio" AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Utilizar Aplicación: Emisión Generales  -  Database: *  -  User: RPAGDL" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="766,1648" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" ScopeGuid="bbe45847-5d49-4788-a03c-ddef3318a2e1" Version="V2">
                                       <uix:NApplicationCard.Body>
                                         <ActivityAction x:TypeArguments="x:Object">
                                           <ActivityAction.Argument>
                                             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                                           </ActivityAction.Argument>
-                                          <Sequence DisplayName="Pantallas de Emision" sap:VirtualizedContainerService.HintSize="764,8238" sap2010:WorkflowViewState.IdRef="Sequence_749">
+                                          <Sequence DisplayName="Pantallas de Emision" sap:VirtualizedContainerService.HintSize="518,1371" sap2010:WorkflowViewState.IdRef="Sequence_749">
                                             <Sequence.Variables>
                                               <Variable x:TypeArguments="x:Boolean" Name="TieneRiesgoEdificio_bln" />
                                               <Variable x:TypeArguments="x:Boolean" Name="TieneRiesgoContenidos_bln" />
@@ -1080,7 +1082,7 @@
                                                 <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                               </scg:Dictionary>
                                             </sap:WorkflowViewStateService.ViewState>
-                                            <Sequence DisplayName="2.1.2.1) ABRIR PANTALLA EMISION" sap:VirtualizedContainerService.HintSize="730,57" sap2010:WorkflowViewState.IdRef="Sequence_766">
+                                            <Sequence DisplayName="2.1.2.1) ABRIR PANTALLA EMISION" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="Sequence_766">
                                               <Sequence.Variables>
                                                 <Variable x:TypeArguments="ui:UiElement" Name="ClicEmision" />
                                               </Sequence.Variables>
@@ -1163,7 +1165,7 @@
                                                 </sap:WorkflowViewStateService.ViewState>
                                               </uix:NClick>
                                             </Sequence>
-                                            <Sequence sap2010:Annotation.AnnotationText="2.1.2.2) PANTALLA EMISION" DisplayName="2.1.2.2) PANTALLA EMISION" sap:VirtualizedContainerService.HintSize="730,718" sap2010:WorkflowViewState.IdRef="Sequence_794">
+                                            <Sequence sap2010:Annotation.AnnotationText="2.1.2.2) PANTALLA EMISION" DisplayName="2.1.2.2) PANTALLA EMISION" sap:VirtualizedContainerService.HintSize="484,718" sap2010:WorkflowViewState.IdRef="Sequence_794">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1639,7 +1641,7 @@
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
                                             </Assign>
-                                            <If Condition="[CurrentRowSolicitud(&quot;TIPO_MOVIMIENTO&quot;).ToString.Contains(&quot;RENOVACION&quot;)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="730,250" sap2010:WorkflowViewState.IdRef="If_216">
+                                            <If Condition="[CurrentRowSolicitud(&quot;TIPO_MOVIMIENTO&quot;).ToString.Contains(&quot;RENOVACION&quot;)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="484,250" sap2010:WorkflowViewState.IdRef="If_216">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -1806,7 +1808,7 @@
                                                 </Sequence>
                                               </If.Else>
                                             </If>
-                                            <If sap2010:Annotation.AnnotationText="EsPolizaCanceladaAutoma_bln = False" Condition="[EsPolizaCanceladaAutoma_bln = False]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="730,6978" sap2010:WorkflowViewState.IdRef="If_215">
+                                            <If sap2010:Annotation.AnnotationText="EsPolizaCanceladaAutoma_bln = False" Condition="[EsPolizaCanceladaAutoma_bln = False]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="872,10099" sap2010:WorkflowViewState.IdRef="If_215">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -1815,7 +1817,7 @@
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
                                               <If.Then>
-                                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="728,6727" sap2010:WorkflowViewState.IdRef="Sequence_1382">
+                                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="870,9871" sap2010:WorkflowViewState.IdRef="Sequence_1382">
                                                   <sap:WorkflowViewStateService.ViewState>
                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -3447,7 +3449,7 @@
                                                       </Assign.Value>
                                                     </Assign>
                                                   </Sequence>
-                                                  <Sequence sap2010:Annotation.AnnotationText="2.1.2.5) PANTALLA DE COBERTURAS" DisplayName="2.1.2.5) COBERTURAS" sap:VirtualizedContainerService.HintSize="836,9327" sap2010:WorkflowViewState.IdRef="Sequence_1591">
+                                                  <Sequence sap2010:Annotation.AnnotationText="2.1.2.5) PANTALLA DE COBERTURAS" DisplayName="2.1.2.5) COBERTURAS" sap:VirtualizedContainerService.HintSize="836,9359" sap2010:WorkflowViewState.IdRef="Sequence_1591">
                                                     <Sequence.Variables>
                                                       <Variable x:TypeArguments="x:Boolean" Name="ExisteCobertura_bln" />
                                                       <Variable x:TypeArguments="x:String" Name="TextoBuscar_str" />
@@ -5240,7 +5242,7 @@
                                                           </scg:Dictionary>
                                                         </sap:WorkflowViewStateService.ViewState>
                                                       </ui:ForEachRow>
-                                                      <Sequence sap2010:Annotation.AnnotationText="BORRAR COBERTURAS DE PANTALLA QUE NO ESTAN EN LA HC" DisplayName="BORRAR COBERTURAS DE PANTALLA QUE NO ESTAN EN LA HC" sap:VirtualizedContainerService.HintSize="768,6506" sap2010:WorkflowViewState.IdRef="Sequence_881">
+                                                      <Sequence sap2010:Annotation.AnnotationText="BORRAR COBERTURAS DE PANTALLA QUE NO ESTAN EN LA HC" DisplayName="BORRAR COBERTURAS DE PANTALLA QUE NO ESTAN EN LA HC" sap:VirtualizedContainerService.HintSize="660,4850.999999999999" sap2010:WorkflowViewState.IdRef="Sequence_881">
                                                         <Sequence.Variables>
                                                           <Variable x:TypeArguments="x:String" Name="TextoOcr_str" />
                                                           <Variable x:TypeArguments="x:String" Name="TextoOcr1_str" />
@@ -5261,7 +5263,7 @@
                                                             <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
                                                           </scg:Dictionary>
                                                         </sap:WorkflowViewStateService.ViewState>
-                                                        <Sequence DisplayName="Preparar Pantalla" sap:VirtualizedContainerService.HintSize="734,57" sap2010:WorkflowViewState.IdRef="Sequence_1090">
+                                                        <Sequence DisplayName="Preparar Pantalla" sap:VirtualizedContainerService.HintSize="626,57" sap2010:WorkflowViewState.IdRef="Sequence_1090">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -5359,7 +5361,7 @@
                                                             </sap:WorkflowViewStateService.ViewState>
                                                           </ui:InterruptibleWhile>
                                                         </Sequence>
-                                                        <Sequence sap2010:Annotation.AnnotationText="OBTENER coberturas de la pantalla en un listado" DisplayName="OBTENER coberturas de la pantalla en un listado" sap:VirtualizedContainerService.HintSize="734,88" sap2010:WorkflowViewState.IdRef="Sequence_1312">
+                                                        <Sequence sap2010:Annotation.AnnotationText="OBTENER coberturas de la pantalla en un listado" DisplayName="OBTENER coberturas de la pantalla en un listado" sap:VirtualizedContainerService.HintSize="626,88" sap2010:WorkflowViewState.IdRef="Sequence_1312">
                                                           <Sequence.Variables>
                                                             <Variable x:TypeArguments="s:String[]" Name="CadenaSplited_lst" />
                                                             <Variable x:TypeArguments="s:String[]" Name="RenglonesDePantalla_lst" />
@@ -5416,18 +5418,18 @@
                                                           </Assign>
                                                           <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="Recorred todas las pantallas. en caso que las cobertures sean menor a 25 se sale del ciclo" Condition="[PantallaActual_int &lt;=PantallasConsideradas_int]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="416,93" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_33">
                                                             <ui:InterruptibleWhile.Body>
-                                                              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="520,1661" sap2010:WorkflowViewState.IdRef="Sequence_1315">
+                                                              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="484,108" sap2010:WorkflowViewState.IdRef="Sequence_1315">
                                                                 <sap:WorkflowViewStateService.ViewState>
                                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                     <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
-                                                                <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="486,1601" sap2010:WorkflowViewState.IdRef="Sequence_1284">
+                                                                <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Sequence_1284">
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                                      <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
                                                                   <uix:NGetText DisplayName="Obtener texto 'client' en CoberturasEnPantalla_str" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,143" sap2010:WorkflowViewState.IdRef="NGetText_18" ScopeIdentifier="bbe45847-5d49-4788-a03c-ddef3318a2e1" Version="V1">
@@ -5470,9 +5472,9 @@
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </Assign>
-                                                                  <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="ESTRAR COBERTURAS DE LA PANTALLA EN LA LISTA CoberturasExtraidas_lst" Condition="[RenglonActual_int&lt;RenglonesDePantalla_lst.Length]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="452,201" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_32">
+                                                                  <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="ESTRAR COBERTURAS DE LA PANTALLA EN LA LISTA CoberturasExtraidas_lst" Condition="[RenglonActual_int&lt;RenglonesDePantalla_lst.Length]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="488,1214" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_32">
                                                                     <ui:InterruptibleWhile.Body>
-                                                                      <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_1281">
+                                                                      <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="486,1052" sap2010:WorkflowViewState.IdRef="Sequence_1281">
                                                                         <Sequence.Variables>
                                                                           <Variable x:TypeArguments="x:Int32" Name="Ini_int" />
                                                                           <Variable x:TypeArguments="x:Int32" Name="Fin_int" />
@@ -5481,8 +5483,8 @@
                                                                         </Sequence.Variables>
                                                                         <sap:WorkflowViewStateService.ViewState>
                                                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                            <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                           </scg:Dictionary>
                                                                         </sap:WorkflowViewStateService.ViewState>
                                                                         <Assign DisplayName="Ini_int" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_1042">
@@ -5599,7 +5601,7 @@
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </uix:NKeyboardShortcuts>
-                                                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Atajos del teclado 'client'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,329" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_65" InteractionMode="HardwareEvents" ScopeIdentifier="bbe45847-5d49-4788-a03c-ddef3318a2e1" Shortcuts="[d(hk)][k(PgDn)][u(hk)]" Timeout="360" Version="V1">
+                                                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Atajos del teclado 'client'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,329" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_65" InteractionMode="HardwareEvents" ScopeIdentifier="bbe45847-5d49-4788-a03c-ddef3318a2e1" Shortcuts="[d(hk)][k(PgDn)][u(hk)]" Timeout="360" Version="V1">
                                                                     <uix:NKeyboardShortcuts.Target>
                                                                       <uix:TargetAnchorable DesignTimeRectangle="597, 311, 746, 458" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='ThunderRT6FormDC' title='Emisión - Inciso. # 1 (*)' /&gt;&lt;wnd aaname='Horizontal' cls='ListView20WndClass' /&gt;&lt;ctrl role='client' /&gt;" FuzzySelectorArgument="&lt;wnd cls='ThunderRT6FormDC' title='Emisión - Inciso. # 1 (*)' /&gt;&lt;wnd aaname='Horizontal' cls='ListView20WndClass' /&gt;&lt;ctrl role='client' automationid='' /&gt;" Guid="c5494b57-e0af-49fd-8e52-e75b212a434d" ImageBase64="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6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOKNwBAKADCncAAOiAwh0AADqgcAcAgA4o3AEAoAMKdwAA6IDCHQAAOqBwBwCADijcAQCgAwp3AADogMIdAAA6oHAHAIAOrAr3f//73w/HP//5TyGEEAeidg8VQgghajEW7v/1/v8BvzZyTJFAqNAAAAAASUVORK5CYII=" InformativeScreenshot="f24e66badac389a0e4652554e20de0b4.png" ScopeSelectorArgument="&lt;wnd app='sisemidanos.exe' cls='ThunderRT6MDIForm' title='Emisión Generales  -  Database: *  -  User: RPAGDL' /&gt;" SearchSteps="Selector, FuzzySelector, Image" WaitForReadyArgument="Complete">
                                                                         <uix:TargetAnchorable.Anchors>
@@ -5615,7 +5617,7 @@
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </uix:NKeyboardShortcuts>
-                                                                  <Assign DisplayName="PantallaActual_int" sap:VirtualizedContainerService.HintSize="452,166" sap2010:WorkflowViewState.IdRef="Assign_1114">
+                                                                  <Assign DisplayName="PantallaActual_int" sap:VirtualizedContainerService.HintSize="488,166" sap2010:WorkflowViewState.IdRef="Assign_1114">
                                                                     <Assign.To>
                                                                       <OutArgument x:TypeArguments="x:Int32">[PantallaActual_int]</OutArgument>
                                                                     </Assign.To>
@@ -5640,7 +5642,7 @@
                                                             </sap:WorkflowViewStateService.ViewState>
                                                           </ui:InterruptibleWhile>
                                                         </Sequence>
-                                                        <Assign DisplayName="ContaDeLista_int" sap:VirtualizedContainerService.HintSize="734,175" sap2010:WorkflowViewState.IdRef="Assign_1115">
+                                                        <Assign DisplayName="ContaDeLista_int" sap:VirtualizedContainerService.HintSize="626,175" sap2010:WorkflowViewState.IdRef="Assign_1115">
                                                           <Assign.To>
                                                             <OutArgument x:TypeArguments="x:Int32">[ContaDeLista_int]</OutArgument>
                                                           </Assign.To>
@@ -5654,9 +5656,9 @@
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
                                                         </Assign>
-                                                        <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="ContaDeLista_int&lt;CoberturasExtraidas_lst.Count" Condition="[ContaDeLista_int&lt;CoberturasExtraidas_lst.Count]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="734,393" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_45">
+                                                        <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="ContaDeLista_int&lt;CoberturasExtraidas_lst.Count" Condition="[ContaDeLista_int&lt;CoberturasExtraidas_lst.Count]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="626,511" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_45">
                                                           <ui:InterruptibleWhile.Body>
-                                                            <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="450,231" sap2010:WorkflowViewState.IdRef="Sequence_1356">
+                                                            <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="450,349" sap2010:WorkflowViewState.IdRef="Sequence_1356">
                                                               <sap:WorkflowViewStateService.ViewState>
                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -5670,7 +5672,7 @@
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
                                                               </WriteLine>
-                                                              <Assign DisplayName="ContaDeLista_int" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Assign_1116">
+                                                              <Assign DisplayName="ContaDeLista_int" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_1116">
                                                                 <Assign.To>
                                                                   <OutArgument x:TypeArguments="x:Int32">[ContaDeLista_int]</OutArgument>
                                                                 </Assign.To>
@@ -5679,8 +5681,8 @@
                                                                 </Assign.Value>
                                                                 <sap:WorkflowViewStateService.ViewState>
                                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                    <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
                                                               </Assign>
@@ -5694,7 +5696,7 @@
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
                                                         </ui:InterruptibleWhile>
-                                                        <Sequence sap2010:Annotation.AnnotationText="Borrar Físicamente las Coberturas no incluidas" DisplayName="Nuevo Borrar Coberturas no incluidas" sap:VirtualizedContainerService.HintSize="734,5600" sap2010:WorkflowViewState.IdRef="Sequence_1342">
+                                                        <Sequence sap2010:Annotation.AnnotationText="Borrar Físicamente las Coberturas no incluidas" DisplayName="Nuevo Borrar Coberturas no incluidas" sap:VirtualizedContainerService.HintSize="626,3215" sap2010:WorkflowViewState.IdRef="Sequence_1342">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -5702,7 +5704,7 @@
                                                               <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
-                                                          <Assign DisplayName="ContaDeLista_int" sap:VirtualizedContainerService.HintSize="700,175" sap2010:WorkflowViewState.IdRef="Assign_1076">
+                                                          <Assign DisplayName="ContaDeLista_int" sap:VirtualizedContainerService.HintSize="592,175" sap2010:WorkflowViewState.IdRef="Assign_1076">
                                                             <Assign.To>
                                                               <OutArgument x:TypeArguments="x:Int32">[ContaDeLista_int]</OutArgument>
                                                             </Assign.To>
@@ -5715,23 +5717,23 @@
                                                               </scg:Dictionary>
                                                             </sap:WorkflowViewStateService.ViewState>
                                                           </Assign>
-                                                          <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="BORRAR FISICAMENTE DE LA PANTALLA LA COBERTURA NO CONSIDERADA EN LA HC&#xD;&#xA;ContaDeLista_int&lt;CoberturasExtraidas_lst.Count" Condition="[ContaDeLista_int&lt;CoberturasExtraidas_lst.Count]" DisplayName="Nuevo Borrar físicamentre cobertura de pantalla Mientras" sap:VirtualizedContainerService.HintSize="700,5302" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_39">
+                                                          <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="BORRAR FISICAMENTE DE LA PANTALLA LA COBERTURA NO CONSIDERADA EN LA HC&#xA;ContaDeLista_int&lt;CoberturasExtraidas_lst.Count" Condition="[ContaDeLista_int&lt;CoberturasExtraidas_lst.Count]" DisplayName="Nuevo Borrar físicamentre cobertura de pantalla Mientras" sap:VirtualizedContainerService.HintSize="592,2917" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_39">
                                                             <ui:InterruptibleWhile.Body>
-                                                              <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="698,5135" sap2010:WorkflowViewState.IdRef="Sequence_1314">
+                                                              <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="590,2750" sap2010:WorkflowViewState.IdRef="Sequence_1314">
                                                                 <sap:WorkflowViewStateService.ViewState>
                                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                     <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
-                                                                <WriteLine DisplayName="Escribir línea" sap:VirtualizedContainerService.HintSize="664,123" sap2010:WorkflowViewState.IdRef="WriteLine_191" Text="[&quot;Num=&quot;+ContaDeLista_int.ToString+ &quot;Valor=&quot;+CoberturasExtraidas_lst(ContaDeLista_int).ToString]">
+                                                                <WriteLine DisplayName="Escribir línea" sap:VirtualizedContainerService.HintSize="556,123" sap2010:WorkflowViewState.IdRef="WriteLine_191" Text="[&quot;Num=&quot;+ContaDeLista_int.ToString+ &quot;Valor=&quot;+CoberturasExtraidas_lst(ContaDeLista_int).ToString]">
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                       <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
                                                                 </WriteLine>
-                                                                <Assign DisplayName="CoberturaDePnatllaAct_str" sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="Assign_1078">
+                                                                <Assign DisplayName="CoberturaDePnatllaAct_str" sap:VirtualizedContainerService.HintSize="556,175" sap2010:WorkflowViewState.IdRef="Assign_1078">
                                                                   <Assign.To>
                                                                     <OutArgument x:TypeArguments="x:String">[CoberturaDePnatllaAct_str]</OutArgument>
                                                                   </Assign.To>
@@ -5744,7 +5746,7 @@
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
                                                                 </Assign>
-                                                                <Sequence sap2010:Annotation.AnnotationText="VERIFICAR SI COBERTURA ESTÁ CONSIDERDA LA COBERTURA EN HC" DisplayName="VERIFICAR SI COBERTURA ESTÁ CONSIDERDA LA COBERTURA EN HC" sap:VirtualizedContainerService.HintSize="664,346" sap2010:WorkflowViewState.IdRef="Sequence_1317">
+                                                                <Sequence sap2010:Annotation.AnnotationText="VERIFICAR SI COBERTURA ESTÁ CONSIDERDA LA COBERTURA EN HC" DisplayName="VERIFICAR SI COBERTURA ESTÁ CONSIDERDA LA COBERTURA EN HC" sap:VirtualizedContainerService.HintSize="556,1896" sap2010:WorkflowViewState.IdRef="Sequence_1317">
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -5752,7 +5754,7 @@
                                                                       <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
-                                                                  <Assign DisplayName="EstaCoberturaEnHC_bln" sap:VirtualizedContainerService.HintSize="446,175" sap2010:WorkflowViewState.IdRef="Assign_1079">
+                                                                  <Assign DisplayName="EstaCoberturaEnHC_bln" sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="Assign_1079">
                                                                     <Assign.To>
                                                                       <OutArgument x:TypeArguments="x:Boolean">[EstaCoberturaEnHC_bln]</OutArgument>
                                                                     </Assign.To>
@@ -5765,47 +5767,140 @@
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </Assign>
-                                                                  <TryCatch DisplayName="Intentar capturar" sap:VirtualizedContainerService.HintSize="446,48" sap2010:WorkflowViewState.IdRef="TryCatch_57">
+                                                                  <TryCatch DisplayName="Intentar capturar" sap:VirtualizedContainerService.HintSize="522,1598" sap2010:WorkflowViewState.IdRef="TryCatch_57">
                                                                     <sap:WorkflowViewStateService.ViewState>
                                                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                        <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                     <TryCatch.Try>
-                                                                      <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="450,401" sap2010:WorkflowViewState.IdRef="Sequence_1316">
+                                                                      <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="520,1271" sap2010:WorkflowViewState.IdRef="Sequence_1316">
                                                                         <sap:WorkflowViewStateService.ViewState>
                                                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                             <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                           </scg:Dictionary>
                                                                         </sap:WorkflowViewStateService.ViewState>
-                                                                        <Assign DisplayName="CoberturaLocalizada_dt" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_1080">
-                                                                          <Assign.To>
-                                                                            <OutArgument x:TypeArguments="sd:DataTable">[CoberturaLocalizada_dt]</OutArgument>
-                                                                          </Assign.To>
-                                                                          <Assign.Value>
-                                                                            <InArgument x:TypeArguments="sd:DataTable">[Coberturas_dt.Select("[CoberturasDesc]='"+CoberturaDePnatllaAct_str+"'").CopyToDataTable]</InArgument>
-                                                                          </Assign.Value>
+                                                                        <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="486,1211" sap2010:WorkflowViewState.IdRef="TryCatch_92">
                                                                           <sap:WorkflowViewStateService.ViewState>
                                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                               <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                             </scg:Dictionary>
                                                                           </sap:WorkflowViewStateService.ViewState>
-                                                                        </Assign>
-                                                                        <Assign DisplayName="EstaCoberturaEnHC_bln" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_1081">
-                                                                          <Assign.To>
-                                                                            <OutArgument x:TypeArguments="x:Boolean">[EstaCoberturaEnHC_bln]</OutArgument>
-                                                                          </Assign.To>
-                                                                          <Assign.Value>
-                                                                            <InArgument x:TypeArguments="x:Boolean">True</InArgument>
-                                                                          </Assign.Value>
-                                                                          <sap:WorkflowViewStateService.ViewState>
-                                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                              <x:Boolean x:Key="IsPinned">True</x:Boolean>
-                                                                            </scg:Dictionary>
-                                                                          </sap:WorkflowViewStateService.ViewState>
-                                                                        </Assign>
+                                                                          <TryCatch.Try>
+                                                                            <Sequence DisplayName="Intentar" sap:VirtualizedContainerService.HintSize="484,401" sap2010:WorkflowViewState.IdRef="Sequence_1629">
+                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                  <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                                </scg:Dictionary>
+                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                              <Assign DisplayName="CoberturaLocalizada_dt" sap:VirtualizedContainerService.HintSize="450,175" sap2010:WorkflowViewState.IdRef="Assign_1080">
+                                                                                <Assign.To>
+                                                                                  <OutArgument x:TypeArguments="sd:DataTable">[CoberturaLocalizada_dt]</OutArgument>
+                                                                                </Assign.To>
+                                                                                <Assign.Value>
+                                                                                  <InArgument x:TypeArguments="sd:DataTable">[Coberturas_dt.Select("[CoberturasDesc]='"+CoberturaDePnatllaAct_str+"'").CopyToDataTable]</InArgument>
+                                                                                </Assign.Value>
+                                                                                <sap:WorkflowViewStateService.ViewState>
+                                                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                    <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                                  </scg:Dictionary>
+                                                                                </sap:WorkflowViewStateService.ViewState>
+                                                                              </Assign>
+                                                                              <Assign DisplayName="EstaCoberturaEnHC_bln" sap:VirtualizedContainerService.HintSize="450,166" sap2010:WorkflowViewState.IdRef="Assign_1202">
+                                                                                <Assign.To>
+                                                                                  <OutArgument x:TypeArguments="x:Boolean">[EstaCoberturaEnHC_bln]</OutArgument>
+                                                                                </Assign.To>
+                                                                                <Assign.Value>
+                                                                                  <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                                                                                </Assign.Value>
+                                                                                <sap:WorkflowViewStateService.ViewState>
+                                                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                    <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                                  </scg:Dictionary>
+                                                                                </sap:WorkflowViewStateService.ViewState>
+                                                                              </Assign>
+                                                                            </Sequence>
+                                                                          </TryCatch.Try>
+                                                                          <TryCatch.Catches>
+                                                                            <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_89">
+                                                                              <ActivityAction x:TypeArguments="s:Exception">
+                                                                                <ActivityAction.Argument>
+                                                                                  <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                                                                </ActivityAction.Argument>
+                                                                                <Sequence DisplayName="Capturar" sap:VirtualizedContainerService.HintSize="484,659" sap2010:WorkflowViewState.IdRef="Sequence_1628">
+                                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                      <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                                    </scg:Dictionary>
+                                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                                  <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="450,599" sap2010:WorkflowViewState.IdRef="Sequence_1632">
+                                                                                    <Sequence.Variables>
+                                                                                      <Variable x:TypeArguments="x:String" Name="Numero_M" />
+                                                                                    </Sequence.Variables>
+                                                                                    <sap:WorkflowViewStateService.ViewState>
+                                                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                        <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                                      </scg:Dictionary>
+                                                                                    </sap:WorkflowViewStateService.ViewState>
+                                                                                    <Assign DisplayName="Asignar" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_1201">
+                                                                                      <Assign.To>
+                                                                                        <OutArgument x:TypeArguments="x:String">[Numero_M]</OutArgument>
+                                                                                      </Assign.To>
+                                                                                      <Assign.Value>
+                                                                                        <InArgument x:TypeArguments="x:String">[System.Text.RegularExpressions.Regex.Match(CoberturaDePnatllaAct_str, "\(\d+\)").Value]</InArgument>
+                                                                                      </Assign.Value>
+                                                                                      <sap:WorkflowViewStateService.ViewState>
+                                                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                          <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                                        </scg:Dictionary>
+                                                                                      </sap:WorkflowViewStateService.ViewState>
+                                                                                    </Assign>
+                                                                                    <Assign DisplayName="CoberturaLocalizada_dt" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_1200">
+                                                                                      <Assign.To>
+                                                                                        <OutArgument x:TypeArguments="sd:DataTable">[CoberturaLocalizada_dt]</OutArgument>
+                                                                                      </Assign.To>
+                                                                                      <Assign.Value>
+                                                                                        <InArgument x:TypeArguments="sd:DataTable" xml:space="preserve">[Coberturas_dt.Select("[CoberturasDesc] LIKE '%" &amp;  Numero_M &amp; "%'").CopyToDataTable]</InArgument>
+                                                                                      </Assign.Value>
+                                                                                      <sap:WorkflowViewStateService.ViewState>
+                                                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                          <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                                        </scg:Dictionary>
+                                                                                      </sap:WorkflowViewStateService.ViewState>
+                                                                                    </Assign>
+                                                                                    <Assign DisplayName="EstaCoberturaEnHC_bln" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_1081">
+                                                                                      <Assign.To>
+                                                                                        <OutArgument x:TypeArguments="x:Boolean">[EstaCoberturaEnHC_bln]</OutArgument>
+                                                                                      </Assign.To>
+                                                                                      <Assign.Value>
+                                                                                        <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                                                                                      </Assign.Value>
+                                                                                      <sap:WorkflowViewStateService.ViewState>
+                                                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                          <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                                        </scg:Dictionary>
+                                                                                      </sap:WorkflowViewStateService.ViewState>
+                                                                                    </Assign>
+                                                                                  </Sequence>
+                                                                                </Sequence>
+                                                                              </ActivityAction>
+                                                                            </Catch>
+                                                                          </TryCatch.Catches>
+                                                                          <TryCatch.Finally>
+                                                                            <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="484,25" sap2010:WorkflowViewState.IdRef="Sequence_1630">
+                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                </scg:Dictionary>
+                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                            </Sequence>
+                                                                          </TryCatch.Finally>
+                                                                        </TryCatch>
                                                                       </Sequence>
                                                                     </TryCatch.Try>
                                                                     <TryCatch.Catches>
@@ -5820,7 +5915,7 @@
                                                                           <ActivityAction.Argument>
                                                                             <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
                                                                           </ActivityAction.Argument>
-                                                                          <Assign DisplayName="EstaCoberturaEnHC_bln" sap:VirtualizedContainerService.HintSize="450,143" sap2010:WorkflowViewState.IdRef="Assign_1082">
+                                                                          <Assign DisplayName="EstaCoberturaEnHC_bln" sap:VirtualizedContainerService.HintSize="520,143" sap2010:WorkflowViewState.IdRef="Assign_1082">
                                                                             <Assign.To>
                                                                               <OutArgument x:TypeArguments="x:Boolean">[EstaCoberturaEnHC_bln]</OutArgument>
                                                                             </Assign.To>
@@ -5837,7 +5932,7 @@
                                                                       </Catch>
                                                                     </TryCatch.Catches>
                                                                     <TryCatch.Finally>
-                                                                      <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_1621">
+                                                                      <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="520,25" sap2010:WorkflowViewState.IdRef="Sequence_1621">
                                                                         <sap:WorkflowViewStateService.ViewState>
                                                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -5847,7 +5942,7 @@
                                                                     </TryCatch.Finally>
                                                                   </TryCatch>
                                                                 </Sequence>
-                                                                <If sap2010:Annotation.AnnotationText="EstaCoberturaEnHC_bln = False procede a quitar la cobertura de la pantalla." Condition="[EstaCoberturaEnHC_bln = False]" DisplayName="Si EstaCoberturaEnHC_bln = False" sap:VirtualizedContainerService.HintSize="664,4265" sap2010:WorkflowViewState.IdRef="If_210">
+                                                                <If sap2010:Annotation.AnnotationText="EstaCoberturaEnHC_bln = False procede a quitar la cobertura de la pantalla." Condition="[EstaCoberturaEnHC_bln = False]" DisplayName="Si EstaCoberturaEnHC_bln = False" sap:VirtualizedContainerService.HintSize="556,330" sap2010:WorkflowViewState.IdRef="If_210">
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                       <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -5856,11 +5951,11 @@
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
                                                                   <If.Then>
-                                                                    <Sequence sap2010:Annotation.AnnotationText="NO ESTA LA COBERTURA Y SE BORRARÁ DE PANTALLA" DisplayName="NO ESTA LA COBERTURA Y SE BORRARÁ DE PANTALLA" sap:VirtualizedContainerService.HintSize="662,4070" sap2010:WorkflowViewState.IdRef="Sequence_1340">
+                                                                    <Sequence sap2010:Annotation.AnnotationText="NO ESTA LA COBERTURA Y SE BORRARÁ DE PANTALLA" DisplayName="NO ESTA LA COBERTURA Y SE BORRARÁ DE PANTALLA" sap:VirtualizedContainerService.HintSize="450,56" sap2010:WorkflowViewState.IdRef="Sequence_1340">
                                                                       <sap:WorkflowViewStateService.ViewState>
                                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                                          <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                           <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
                                                                         </scg:Dictionary>
                                                                       </sap:WorkflowViewStateService.ViewState>
@@ -5957,7 +6052,7 @@
                                                                           </scg:Dictionary>
                                                                         </sap:WorkflowViewStateService.ViewState>
                                                                       </uix:NGetText>
-                                                                      <Sequence sap2010:Annotation.AnnotationText="Verificar si existe Cobertura a Borrar en Pantalla" DisplayName="Verificar si existe Cobertura en Pantalla" sap:VirtualizedContainerService.HintSize="628,2097" sap2010:WorkflowViewState.IdRef="Sequence_1348">
+                                                                      <Sequence sap2010:Annotation.AnnotationText="Verificar si existe Cobertura a Borrar en Pantalla" DisplayName="Verificar si existe Cobertura en Pantalla" sap:VirtualizedContainerService.HintSize="628,2057" sap2010:WorkflowViewState.IdRef="Sequence_1348">
                                                                         <sap:WorkflowViewStateService.ViewState>
                                                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -5978,7 +6073,7 @@
                                                                             </scg:Dictionary>
                                                                           </sap:WorkflowViewStateService.ViewState>
                                                                         </Assign>
-                                                                        <If Condition="[CoberturasEnPantalla_str.Contains(CoberturaDePnatllaAct_str)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="594,1799" sap2010:WorkflowViewState.IdRef="If_212">
+                                                                        <If Condition="[CoberturasEnPantalla_str.Contains(CoberturaDePnatllaAct_str)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="594,1759" sap2010:WorkflowViewState.IdRef="If_212">
                                                                           <sap:WorkflowViewStateService.ViewState>
                                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -6004,7 +6099,7 @@
                                                                             </Sequence>
                                                                           </If.Then>
                                                                           <If.Else>
-                                                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="592,1644" sap2010:WorkflowViewState.IdRef="Sequence_1347">
+                                                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="592,1604" sap2010:WorkflowViewState.IdRef="Sequence_1347">
                                                                               <sap:WorkflowViewStateService.ViewState>
                                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -6024,9 +6119,9 @@
                                                                                   </scg:Dictionary>
                                                                                 </sap:WorkflowViewStateService.ViewState>
                                                                               </Assign>
-                                                                              <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[PgDwn_int&lt;=2 and ExisteCobertura_bln = False]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="558,1409" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_44">
+                                                                              <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[PgDwn_int&lt;=2 and ExisteCobertura_bln = False]" DisplayName="Mientras" sap:VirtualizedContainerService.HintSize="558,1369" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_44">
                                                                                 <ui:InterruptibleWhile.Body>
-                                                                                  <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="556,1287" sap2010:WorkflowViewState.IdRef="Sequence_1346">
+                                                                                  <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="556,1247" sap2010:WorkflowViewState.IdRef="Sequence_1346">
                                                                                     <sap:WorkflowViewStateService.ViewState>
                                                                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -6046,7 +6141,7 @@
                                                                                         </scg:Dictionary>
                                                                                       </sap:WorkflowViewStateService.ViewState>
                                                                                     </uix:NGetText>
-                                                                                    <If Condition="[CoberturasEnPantalla_str.Contains(CoberturaDePnatllaAct_str)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="522,918" sap2010:WorkflowViewState.IdRef="If_211">
+                                                                                    <If Condition="[CoberturasEnPantalla_str.Contains(CoberturaDePnatllaAct_str)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="522,878" sap2010:WorkflowViewState.IdRef="If_211">
                                                                                       <sap:WorkflowViewStateService.ViewState>
                                                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -6072,7 +6167,7 @@
                                                                                         </Sequence>
                                                                                       </If.Then>
                                                                                       <If.Else>
-                                                                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="520,671" sap2010:WorkflowViewState.IdRef="Sequence_1345">
+                                                                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="520,631" sap2010:WorkflowViewState.IdRef="Sequence_1345">
                                                                                           <sap:WorkflowViewStateService.ViewState>
                                                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -6099,7 +6194,7 @@
                                                                                                     <uix:NClick.Target>
                                                                                                       <uix:TargetAnchorable CVScreenId="90a6a50f-2dc1-4efc-8efc-f546d03f0739" CvElementArea="1325, 751, 20, 20" CvType="ArrowButton" DesignTimeRectangle="1326, 752, 17, 17" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='32768' title='Emisión - Inciso. # 1 (PRODUCCION)' /&gt;&lt;wnd aaname='Horizontal' cls='ListView20WndClass' /&gt;&lt;ctrl automationid='NonClientVerticalScrollBar' /&gt;&lt;ctrl automationid='DownButton' /&gt;" Guid="504cbbde-fa5c-463b-a650-e9fde67013ca" InformativeScreenshot="3529de258e9648e558add705e5352cc6.jpg" ScopeSelectorArgument="&lt;wnd app='sisemidanos.exe' cls='ThunderRT6MDIForm' title='Emisión Generales  -  Database: PRODUCCION  -  User: RPAGDL' /&gt;" SearchSteps="Selector, CV" Version="V6">
                                                                                                         <uix:TargetAnchorable.Anchors>
-                                                                                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                                                                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                                                                                                             <uix:Target CVScreenId="90a6a50f-2dc1-4efc-8efc-f546d03f0739" CvElementArea="1309, 769, 18, 18" CvType="ArrowButton" DesignTimeRectangle="1309, 769, 17, 17" ElementType="Button" FuzzySelectorArgument="&lt;wnd ctrlid='32768' title='Emisión - Inciso. # 1 (PRODUCCION)' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;wnd aaname='Horizontal' cls='ListView20WndClass' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl automationid='NonClientHorizontalScrollBar' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;&lt;ctrl automationid='DownButton' role='push button' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Column right' /&gt;" Guid="cb82fc7f-5286-4291-a6fd-a089537a1866" SearchSteps="FuzzySelector, CV" />
                                                                                                           </scg:List>
                                                                                                         </uix:TargetAnchorable.Anchors>
@@ -6120,7 +6215,7 @@
                                                                                               </scg:Dictionary>
                                                                                             </sap:WorkflowViewStateService.ViewState>
                                                                                           </ui:RepeatNumberOfTimesX>
-                                                                                          <ui:CommentOut DisplayName="Comentar" sap:VirtualizedContainerService.HintSize="486,167" sap2010:WorkflowViewState.IdRef="CommentOut_215">
+                                                                                          <ui:CommentOut DisplayName="Comentar" sap:VirtualizedContainerService.HintSize="486,127" sap2010:WorkflowViewState.IdRef="CommentOut_215">
                                                                                             <ui:CommentOut.Body>
                                                                                               <Sequence DisplayName="Actividades ignoradas" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_1623">
                                                                                                 <sap:WorkflowViewStateService.ViewState>
@@ -6393,17 +6488,17 @@
                                                                     </Sequence>
                                                                   </If.Then>
                                                                   <If.Else>
-                                                                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="662,25" sap2010:WorkflowViewState.IdRef="Sequence_1341">
+                                                                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_1341">
                                                                       <sap:WorkflowViewStateService.ViewState>
                                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                          <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                         </scg:Dictionary>
                                                                       </sap:WorkflowViewStateService.ViewState>
                                                                     </Sequence>
                                                                   </If.Else>
                                                                 </If>
-                                                                <Assign DisplayName="Asignar" sap:VirtualizedContainerService.HintSize="664,166" sap2010:WorkflowViewState.IdRef="Assign_1077">
+                                                                <Assign DisplayName="Asignar" sap:VirtualizedContainerService.HintSize="556,166" sap2010:WorkflowViewState.IdRef="Assign_1077">
                                                                   <Assign.To>
                                                                     <OutArgument x:TypeArguments="x:Int32">[ContaDeLista_int]</OutArgument>
                                                                   </Assign.To>
@@ -6427,15 +6522,15 @@
                                                             </sap:WorkflowViewStateService.ViewState>
                                                           </ui:InterruptibleWhile>
                                                         </Sequence>
-                                                        <Sequence sap2010:Annotation.AnnotationText="Leer SUMA TOTAL y PRIMA NETA DE PANTALLA" DisplayName="Leer SUMA TOTAL y PRIMA NETA DE PANTALLA" sap:VirtualizedContainerService.HintSize="734,79" sap2010:WorkflowViewState.IdRef="Sequence_975">
+                                                        <Sequence sap2010:Annotation.AnnotationText="Leer SUMA TOTAL y PRIMA NETA DE PANTALLA" DisplayName="Leer SUMA TOTAL y PRIMA NETA DE PANTALLA" sap:VirtualizedContainerService.HintSize="626,714" sap2010:WorkflowViewState.IdRef="Sequence_975">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                               <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
-                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                              <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
-                                                          <p:CVScope ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ScopeId="{x:Null}" ScrollOffset="{x:Null}" Server="{x:Null}" ApiKey="zjQKRDIfm5tX9rrR5l0b9qO9/1lnFpMwxuv1/dJjY9jtl2z4AfRYO/Tw67FIhBliSpTaInj3nQfMCHUiDbWfiw==" CvMethod="ElementDetection, OCR" DesignTimeCacheId="d5f01c77-a6c5-4204-9b1f-2c33ad2a7486" DisplayName="Ámbito de pantalla de CV 'ThunderRT6Frame'" sap:VirtualizedContainerService.HintSize="433.6,1004.8" sap2010:WorkflowViewState.IdRef="CVScope_4" SendOnPremData="False" Version="V5">
+                                                          <p:CVScope ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ScopeId="{x:Null}" ScrollOffset="{x:Null}" Server="{x:Null}" ApiKey="zjQKRDIfm5tX9rrR5l0b9qO9/1lnFpMwxuv1/dJjY9jtl2z4AfRYO/Tw67FIhBliSpTaInj3nQfMCHUiDbWfiw==" CvMethod="ElementDetection, OCR" DesignTimeCacheId="d5f01c77-a6c5-4204-9b1f-2c33ad2a7486" DisplayName="Ámbito de pantalla de CV 'ThunderRT6Frame'" sap:VirtualizedContainerService.HintSize="434,600" sap2010:WorkflowViewState.IdRef="CVScope_4" SendOnPremData="False" Version="V5">
                                                             <p:CVScope.Body>
                                                               <ActivityAction x:TypeArguments="x:Object">
                                                                 <ActivityAction.Argument>
@@ -6447,7 +6542,7 @@
                                                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
-                                                                  <p:CvGetTextWithDescriptor DelayScreenshotAfterScroll="{x:Null}" ScrollDirection="{x:Null}" ScrollOffset="{x:Null}" Descriptor="[&quot;Target: InputBox (9,28,110,18)&quot; +&#xA;&quot;Anchor: Text 'Suma Aseg.' (9,16,67,12)&quot;]" DesignTimeCacheId="d5f01c77-a6c5-4204-9b1f-2c33ad2a7486" DesignTimeScaleFactor="1" DisplayName="Texto de obtención de CV - TextoSumaTotal_str" sap:VirtualizedContainerService.HintSize="400,221.6" sap2010:WorkflowViewState.IdRef="CvGetTextWithDescriptor_3" InformativeScreenshot="a438efd26ba3ae3e129eb2db5c13c143" NumberOfScrolls="2" RefreshBefore="True" Result="[TextoSumaTotal_str]" TimeoutMS="300000" Version="V5">
+                                                                  <p:CvGetTextWithDescriptor DelayScreenshotAfterScroll="{x:Null}" ScrollDirection="{x:Null}" ScrollOffset="{x:Null}" Descriptor="[&quot;Target: InputBox (9,28,110,18)&quot; +&#xA;&quot;Anchor: Text 'Suma Aseg.' (9,16,67,12)&quot;]" DesignTimeCacheId="d5f01c77-a6c5-4204-9b1f-2c33ad2a7486" DesignTimeScaleFactor="1" DisplayName="Texto de obtención de CV - TextoSumaTotal_str" sap:VirtualizedContainerService.HintSize="400,57" sap2010:WorkflowViewState.IdRef="CvGetTextWithDescriptor_3" InformativeScreenshot="a438efd26ba3ae3e129eb2db5c13c143" NumberOfScrolls="2" RefreshBefore="True" Result="[TextoSumaTotal_str]" TimeoutMS="300000" Version="V5">
                                                                     <p:CvGetTextWithDescriptor.DesignTimeDescriptor>
                                                                       <uc:CvDescriptor Id="df73127a-830e-4d84-86fe-f96a68313387">
                                                                         <uc:CvDescriptor.Anchors>
@@ -6466,8 +6561,8 @@
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </p:CvGetTextWithDescriptor>
-                                                                  <WriteLine DisplayName="Escribir línea" sap:VirtualizedContainerService.HintSize="400,90.4" sap2010:WorkflowViewState.IdRef="WriteLine_127" Text="[&quot;TextoSumaTotal_str=&quot;+TextoSumaTotal_str]" />
-                                                                  <p:CvGetTextWithDescriptor DelayScreenshotAfterScroll="{x:Null}" ScrollDirection="{x:Null}" ScrollOffset="{x:Null}" Descriptor="[&quot;Target: InputBox (126,28,109,18)&quot; +&#xA;&quot;Anchor: Text 'Prima Neta' (125,15,63,11)&quot;]" DesignTimeCacheId="d5f01c77-a6c5-4204-9b1f-2c33ad2a7486" DesignTimeScaleFactor="1" DisplayName="Texto de obtención de CV - TextoPrimaNeta_str" sap:VirtualizedContainerService.HintSize="400,221.6" sap2010:WorkflowViewState.IdRef="CvGetTextWithDescriptor_4" InformativeScreenshot="349636cd469ec9156781d99b4e169e8f" NumberOfScrolls="2" RefreshBefore="True" Result="[TextoPrimaNeta_str]" TimeoutMS="300000" Version="V5">
+                                                                  <WriteLine DisplayName="Escribir línea" sap:VirtualizedContainerService.HintSize="400,57" sap2010:WorkflowViewState.IdRef="WriteLine_127" Text="[&quot;TextoSumaTotal_str=&quot;+TextoSumaTotal_str]" />
+                                                                  <p:CvGetTextWithDescriptor DelayScreenshotAfterScroll="{x:Null}" ScrollDirection="{x:Null}" ScrollOffset="{x:Null}" Descriptor="[&quot;Target: InputBox (126,28,109,18)&quot; +&#xA;&quot;Anchor: Text 'Prima Neta' (125,15,63,11)&quot;]" DesignTimeCacheId="d5f01c77-a6c5-4204-9b1f-2c33ad2a7486" DesignTimeScaleFactor="1" DisplayName="Texto de obtención de CV - TextoPrimaNeta_str" sap:VirtualizedContainerService.HintSize="400,57" sap2010:WorkflowViewState.IdRef="CvGetTextWithDescriptor_4" InformativeScreenshot="349636cd469ec9156781d99b4e169e8f" NumberOfScrolls="2" RefreshBefore="True" Result="[TextoPrimaNeta_str]" TimeoutMS="300000" Version="V5">
                                                                     <p:CvGetTextWithDescriptor.DesignTimeDescriptor>
                                                                       <uc:CvDescriptor Id="fdb9bd94-69e6-4778-8c91-9f87f9c15cb2">
                                                                         <uc:CvDescriptor.Anchors>
@@ -6486,7 +6581,7 @@
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </p:CvGetTextWithDescriptor>
-                                                                  <WriteLine DisplayName="Escribir línea" sap:VirtualizedContainerService.HintSize="400,90.4" sap2010:WorkflowViewState.IdRef="WriteLine_156" Text="[&quot;TextoPrimaNeta_str=&quot;+TextoPrimaNeta_str]" />
+                                                                  <WriteLine DisplayName="Escribir línea" sap:VirtualizedContainerService.HintSize="400,48" sap2010:WorkflowViewState.IdRef="WriteLine_156" Text="[&quot;TextoPrimaNeta_str=&quot;+TextoPrimaNeta_str]" />
                                                                 </Sequence>
                                                               </ActivityAction>
                                                             </p:CVScope.Body>
@@ -6565,7 +6660,7 @@
                                                             </p:CVScope.UseLocalServer>
                                                             <sap:WorkflowViewStateService.ViewState>
                                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                               </scg:Dictionary>
                                                             </sap:WorkflowViewStateService.ViewState>
@@ -10513,7 +10608,7 @@
                                   </Sequence>
                                 </If.Then>
                                 <If.Else>
-                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="764,90" sap2010:WorkflowViewState.IdRef="Sequence_1369">
+                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="800,90" sap2010:WorkflowViewState.IdRef="Sequence_1369">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -10523,7 +10618,7 @@
                                   </Sequence>
                                 </If.Else>
                               </If>
-                              <Sequence DisplayName="KILL PROCESS" sap:VirtualizedContainerService.HintSize="766,48" sap2010:WorkflowViewState.IdRef="Sequence_706">
+                              <Sequence DisplayName="KILL PROCESS" sap:VirtualizedContainerService.HintSize="802,48" sap2010:WorkflowViewState.IdRef="Sequence_706">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                     <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -10734,7 +10829,7 @@
                     </sap:WorkflowViewStateService.ViewState>
                   </ui:ForEachRow>
                 </Sequence>
-                <Assign DisplayName="ReintentosLoales_int" sap:VirtualizedContainerService.HintSize="732,48" sap2010:WorkflowViewState.IdRef="Assign_906">
+                <Assign DisplayName="ReintentosLoales_int" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Assign_906">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:Int32">[ReintentosLoales_int]</OutArgument>
                   </Assign.To>

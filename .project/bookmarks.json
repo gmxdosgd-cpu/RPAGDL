@@ -6,7 +6,7 @@
         "Annotation": null,
         "Id": "458b2a25-dd71-4785-8d18-6c45ec098093",
         "ActivityIdRef": "AppendRange_1",
-        "ActivityId": "1.90000",
+        "ActivityId": "1.90020",
         "ActivityName": "1.1.1.2) Anexar rango Solicitudes_tbl",
         "IsTransient": false
       },
@@ -15,7 +15,7 @@
         "Annotation": null,
         "Id": "6c260338-e3e4-4459-885f-47961edde3cf",
         "ActivityIdRef": "Sequence_709",
-        "ActivityId": "1.86966",
+        "ActivityId": "1.86986",
         "ActivityName": "1.4) Extraer información del Certificado",
         "IsTransient": false
       },
@@ -100,7 +100,7 @@
         "Annotation": null,
         "Id": "8456f8c4-71cb-4fea-9586-c21a3e4ec267",
         "ActivityIdRef": "Assign_963",
-        "ActivityId": "1.18534",
+        "ActivityId": "1.18913",
         "ActivityName": "X_Coordenada_int",
         "IsTransient": false
       },
@@ -109,7 +109,7 @@
         "Annotation": null,
         "Id": "d72916fd-0433-49e8-a5c7-2919da208d73",
         "ActivityIdRef": "Sequence_1169",
-        "ActivityId": "1.18232",
+        "ActivityId": "1.18611",
         "ActivityName": "Clink en la Cobertura en Pantalla OBTENER NUMERO DE DOWNS",
         "IsTransient": false
       },
@@ -160,6 +160,64 @@
         "ActivityIdRef": "Sequence_28",
         "ActivityId": "1.856",
         "ActivityName": "4.1) Cambiar estatus a solicitudes procesadas",
+        "IsTransient": false
+      }
+    ],
+    "1) Procesamiento de Correos de Solicitud/1.4.1) ExtraerDatosDelCertificadoPDF.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "bdbfabf0-10c6-4e3e-a78e-6ac883dbe24f",
+        "ActivityIdRef": "InvokeWorkflowFile_188",
+        "ActivityId": "1.3030",
+        "ActivityName": "Invoke 1.4.1.1) ObtenerCuotaPorCatalogo workflow",
+        "IsTransient": false
+      },
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "fc904619-bc39-4a31-8e58-9004dc8f181a",
+        "ActivityIdRef": "Sequence_2725",
+        "ActivityId": "1.2584",
+        "ActivityName": "Obtener Cuota para las Primas",
+        "IsTransient": false
+      },
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "b73a371f-32d6-4545-82bf-452363aa8788",
+        "ActivityIdRef": "Switch`1_55",
+        "ActivityId": "1.2440",
+        "ActivityName": "SWITCH PARA GUARDAR DATOS A LA TABLA DE ESPECIFICACIONES",
+        "IsTransient": false
+      },
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "f93819ec-1211-4b56-8484-61fa7d8b2d1a",
+        "ActivityIdRef": "Sequence_3577",
+        "ActivityId": "1.566",
+        "ActivityName": "14) Bienes a la Intemperie/ Outdoor Construction Bienes",
+        "IsTransient": false
+      }
+    ],
+    "1) Procesamiento de Correos de Solicitud/1.4.1.1) ObtenerCuotaPorCatalogo.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "026dd7bd-822e-4dab-aa8d-96fa269d912c",
+        "ActivityIdRef": "Assign_858",
+        "ActivityId": "1.520",
+        "ActivityName": "CuotaEncontrada_tbl",
+        "IsTransient": false
+      },
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "9ca75b1a-b884-4524-ba9e-e7b76e86037b",
+        "ActivityIdRef": "Sequence_376",
+        "ActivityId": "1.503",
+        "ActivityName": "Seleccionando Tabla de Cuotas",
         "IsTransient": false
       }
     ]
