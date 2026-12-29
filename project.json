@@ -1,6 +1,7 @@
 {
   "name": "RIBU22GMX02_EmitPolizaCasaHabNovomar",
-  "projectId": "2ac98554-0d01-406b-b8fd-5080a914895c",
+  "projectId": "42b4a908-a977-4b50-ab34-16a4c65ebc39",
+  "previousProjectId": "2ac98554-0d01-406b-b8fd-5080a914895c",
   "description": "Robot para la Emisión de Póliza Casa-Habitación NOVOMAR - GMX 64 Bits",
   "main": "Main.xaml",
   "dependencies": {
@@ -17,7 +18,7 @@
   "entitiesStores": [],
   "schemaVersion": "4.0",
   "studioVersion": "21.10.5.0",
-  "projectVersion": "1.0.122",
+  "projectVersion": "1.0.123",
   "runtimeOptions": {
     "autoDispose": false,
     "netFrameworkLazyLoading": false,

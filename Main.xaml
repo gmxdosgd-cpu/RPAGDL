@@ -43,7 +43,6 @@
       <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
       <AssemblyReference>mscorlib</AssemblyReference>
       <AssemblyReference>PresentationCore</AssemblyReference>
-      <AssemblyReference>PresentationFramework</AssemblyReference>
       <AssemblyReference>System</AssemblyReference>
       <AssemblyReference>System.Activities</AssemblyReference>
       <AssemblyReference>System.Collections</AssemblyReference>
@@ -99,7 +98,7 @@
       <AssemblyReference>NPOI.Core</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Flowchart sap2010:Annotation.AnnotationText="&#xA;Cambos:&#xA;**20/May/25 Arreglo a Plus&#xA;" DisplayName="Work Flow Global" sap:VirtualizedContainerService.HintSize="1198,814" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+  <Flowchart sap2010:Annotation.AnnotationText="&#xA;Cambos:&#xA;**20/May/25 Arreglo a Plus&#xA;" DisplayName="Work Flow Global" sap:VirtualizedContainerService.HintSize="1874,814" sap2010:WorkflowViewState.IdRef="Flowchart_1">
     <Flowchart.Variables>
       <Variable x:TypeArguments="x:Boolean" Name="NewTransaction" />
       <Variable x:TypeArguments="x:String" Name="Workflow_str" />
@@ -339,7 +338,7 @@
                   <av:PointCollection x:Key="ConnectorLocation">560,140.6 514.8,140.6 514.8,216.4</av:PointCollection>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <Sequence DisplayName="1) Procesamiento de Correos de Solicitud" sap:VirtualizedContainerService.HintSize="684,875" sap2010:WorkflowViewState.IdRef="Sequence_54">
+              <Sequence DisplayName="1) Procesamiento de Correos de Solicitud" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_54">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -426,13 +425,13 @@
                           <av:PointCollection x:Key="ConnectorLocation">665,305.6 665,335.6 504.8,335.6 504.8,346.4</av:PointCollection>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <Sequence DisplayName="2 Registra Datos en Sii" sap:VirtualizedContainerService.HintSize="720,1805" sap2010:WorkflowViewState.IdRef="Sequence_52">
+                      <Sequence DisplayName="2 Registra Datos en Sii" sap:VirtualizedContainerService.HintSize="650,1525" sap2010:WorkflowViewState.IdRef="Sequence_52">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <Assign DisplayName="Workflow_str" sap:VirtualizedContainerService.HintSize="686,175" sap2010:WorkflowViewState.IdRef="Assign_33">
+                        <Assign DisplayName="Workflow_str" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_33">
                           <Assign.To>
                             <OutArgument x:TypeArguments="x:String">[Workflow_str]</OutArgument>
                           </Assign.To>
@@ -440,7 +439,7 @@
                             <InArgument x:TypeArguments="x:String">["2) Registro de Información en el Sii"]</InArgument>
                           </Assign.Value>
                         </Assign>
-                        <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke ManejoDeMensajesErrores" sap:VirtualizedContainerService.HintSize="686,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_15" UnSafe="False" WorkflowFileName="90) CommonFlows\ManejoDeMensajesErrores.xaml">
+                        <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke ManejoDeMensajesErrores" sap:VirtualizedContainerService.HintSize="616,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_15" UnSafe="False" WorkflowFileName="90) CommonFlows\ManejoDeMensajesErrores.xaml">
                           <ui:InvokeWorkflowFile.Arguments>
                             <InArgument x:TypeArguments="x:String" x:Key="i_Mensaje_str">["INI: "+Workflow_str.ToString]</InArgument>
                             <InArgument x:TypeArguments="x:String" x:Key="i_TipoMensaje">i</InArgument>
@@ -453,9 +452,9 @@
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
                         </ui:InvokeWorkflowFile>
-                        <ui:CommentOut DisplayName="Comentar" sap:VirtualizedContainerService.HintSize="686,337" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                        <ui:CommentOut DisplayName="Comentar" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="CommentOut_3">
                           <ui:CommentOut.Body>
-                            <Sequence DisplayName="Actividades ignoradas" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_55">
+                            <Sequence DisplayName="Actividades ignoradas" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_57">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -466,13 +465,19 @@
                                   <OutArgument x:TypeArguments="x:String">[ArchivoSolicitudesDelDia_str]</OutArgument>
                                 </Assign.To>
                                 <Assign.Value>
-                                  <InArgument x:TypeArguments="x:String">["C:\uipath\RIBU22GMX02_EmitPolizaCasaHabNovomar\ArchivosDeSolicitudes\Solicitudes_211020261417.xlsx"]</InArgument>
+                                  <InArgument x:TypeArguments="x:String">["C:\uipath\RIBU22GMX02_EmitPolizaCasaHabNovomar\ArchivosDeSolicitudes\Solicitudes_181220260929.xlsx"]</InArgument>
                                 </Assign.Value>
                               </Assign>
                             </Sequence>
                           </ui:CommentOut.Body>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
                         </ui:CommentOut>
-                        <If Condition="[Configuracion(&quot;EjecutarModulo2&quot;).ToString.Equals(&quot;S&quot;)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="686,888" sap2010:WorkflowViewState.IdRef="If_2">
+                        <If Condition="[Configuracion(&quot;EjecutarModulo2&quot;).ToString.Equals(&quot;S&quot;)]" DisplayName="Si" sap:VirtualizedContainerService.HintSize="616,888" sap2010:WorkflowViewState.IdRef="If_2">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -535,7 +540,7 @@
                             </Sequence>
                           </If.Else>
                         </If>
-                        <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke ManejoDeMensajesErrores" sap:VirtualizedContainerService.HintSize="686,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_17" UnSafe="False" WorkflowFileName="90) CommonFlows\ManejoDeMensajesErrores.xaml">
+                        <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke ManejoDeMensajesErrores" sap:VirtualizedContainerService.HintSize="616,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_17" UnSafe="False" WorkflowFileName="90) CommonFlows\ManejoDeMensajesErrores.xaml">
                           <ui:InvokeWorkflowFile.Arguments>
                             <InArgument x:TypeArguments="x:String" x:Key="i_Mensaje_str">["FIN: "+Workflow_str.ToString]</InArgument>
                             <InArgument x:TypeArguments="x:String" x:Key="i_TipoMensaje">i</InArgument>
@@ -672,7 +677,7 @@
                                           <av:PointCollection x:Key="ConnectorLocation">645.2,584 645.2,614 80.2,614 80.2,305.4</av:PointCollection>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
-                                      <Sequence sap2010:Annotation.AnnotationText="4 Envíar Mail de Reporte de Solicitudes Procesadas" DisplayName="4 Envíar Mail de Reporte de Solicitudes Procesadas" sap:VirtualizedContainerService.HintSize="650,920" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                      <Sequence sap2010:Annotation.AnnotationText="4 Envíar Mail de Reporte de Solicitudes Procesadas" DisplayName="4 Envíar Mail de Reporte de Solicitudes Procesadas" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_16">
                                         <sap:WorkflowViewStateService.ViewState>
                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>

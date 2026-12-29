@@ -118,7 +118,7 @@
         "Annotation": null,
         "Id": "8456f8c4-71cb-4fea-9586-c21a3e4ec267",
         "ActivityIdRef": "Assign_963",
-        "ActivityId": "1.19145",
+        "ActivityId": "1.19148",
         "ActivityName": "X_Coordenada_int",
         "IsTransient": false
       },
@@ -127,7 +127,7 @@
         "Annotation": null,
         "Id": "d72916fd-0433-49e8-a5c7-2919da208d73",
         "ActivityIdRef": "Sequence_1169",
-        "ActivityId": "1.18843",
+        "ActivityId": "1.18846",
         "ActivityName": "Clink en la Cobertura en Pantalla OBTENER NUMERO DE DOWNS",
         "IsTransient": false
       },
@@ -136,7 +136,7 @@
         "Annotation": null,
         "Id": "62cdaf64-070d-47ac-89e4-62c2f43987c4",
         "ActivityIdRef": "Sequence_1340",
-        "ActivityId": "1.10877",
+        "ActivityId": "1.10880",
         "ActivityName": "NO ESTA LA COBERTURA Y SE BORRARÁ DE PANTALLA",
         "IsTransient": false
       },
@@ -145,7 +145,7 @@
         "Annotation": null,
         "Id": "c087e261-342a-4e39-a32d-6888fca3ae79",
         "ActivityIdRef": "Sequence_881",
-        "ActivityId": "1.10045",
+        "ActivityId": "1.10048",
         "ActivityName": "BORRAR COBERTURAS DE PANTALLA QUE NO ESTAN EN LA HC",
         "IsTransient": false
       },
@@ -154,7 +154,7 @@
         "Annotation": null,
         "Id": "bbb60239-29d1-431e-be08-8557bd2a0d78",
         "ActivityIdRef": "If_174",
-        "ActivityId": "1.8876",
+        "ActivityId": "1.8879",
         "ActivityName": "Si",
         "IsTransient": false
       }
